@@ -14,6 +14,7 @@ This is the documentation on how we built this rails app from scratch.
 
 * Checkout our gemfile in the app to view all the gems used.
 
+---
 ### * Feel free to contribute to this project if you think you can make it better.
 ### * You could also clone/fork this project and use it for your own university and develop it further.
 
